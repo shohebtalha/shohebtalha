@@ -1,12 +1,10 @@
 <div align="center">
 
-
-<br>
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shohebtalha-black?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shohebtalha)
 [![Email](https://img.shields.io/badge/Email-shohebtalha%40gmail.com-black?style=for-the-badge&logo=gmail)](mailto:shohebtalha@gmail.com)
 
 </div>
+
 <img src="./assets/terminal-main.svg" alt="Mohammad Shoheb - terminal banner" width="100%">
 
 ---
@@ -20,8 +18,6 @@
 🩺 [CycleCare](https://github.com/shohebtalha/CycleCare) — AI-powered menstrual health & wellness platform, Spring Boot + Spring Security + Hibernate.
 
 ---
-
-
 
 <div align="center">
 
