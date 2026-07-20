@@ -11,7 +11,7 @@
   </style>
   <rect width="1100" height="1500" fill="#0D1117"/>
   <g class="terminal-text" xml:space="preserve">
-    <text x="56" y="50"><tspan fill="#ffffff" class="bold">shoheb@github:~$ </tspan><tspan fill="#ffffff" class="bold">./about.sh</tspan></text>
+    <text x="56" y="50"><tspan fill="#ffffff" class="bold">shoheb@github:~$ </tspan><tspan fill="#ffffff" class="bold">./about_me.sh</tspan></text>
 
 
     <g transform="translate(56, 90)">
@@ -106,39 +106,37 @@
   <rect x="16" y="0" width="16" height="71" fill="#FFB000" opacity="0"><animate attributeName="opacity" values="1;0;0" keyTimes="0;0.07527;1" dur="4.650s" begin="0s" repeatCount="indefinite" calcMode="discrete"/></rect>
   <!-- ...rest of the cursor-bar rects stay exactly as you had them... -->
 </g>
-    <text x="56" y="255" fill="#ffffff">CS Student | Backend Developer | AI Systems Builder</text>
-    <text x="56" y="300" fill="#9a9a9a">&gt; Location    : Visakhapatnam, Andhra Pradesh, India</text>
-    <text x="56" y="330" fill="#9a9a9a">&gt; Education   : B.Tech CSE @ Anil Neerukonda Institute of Tech &amp; Sciences</text>
-    <text x="56" y="360" fill="#9a9a9a">&gt; Focus       : Backend Engineering | Fraud Detection | Applied AI</text>
-    <text x="56" y="420" fill="#9a9a9a">Backend-focused CS student building systems that don't break under pressure.</text>
-    <text x="56" y="450" fill="#9a9a9a">I enjoy architecting APIs, hunting down fraud patterns, and securing real data.</text>
-    <text x="56" y="480" fill="#9a9a9a">I learn best by shipping full projects — from database schema to deployed API.</text>
-    <text x="56" y="540" fill="#555555">----------------------------------------------------------------------------</text>
-    <text x="56" y="610"><tspan fill="#ffffff" class="bold">shoheb@github:~$ </tspan><tspan fill="#ffffff" class="bold">./skills.sh</tspan></text>
-    <text x="56" y="670"><tspan fill="#9a9a9a">  Languages   </tspan><tspan fill="#ffffff">--&gt;  Java | C++ | C | Python | SQL</tspan></text>
-    <text x="56" y="700"><tspan fill="#9a9a9a">Backend     </tspan><tspan fill="#ffffff">--&gt;  Spring Boot | Spring Security | Hibernate | FastAPI</tspan></text>
-    <text x="56" y="730"><tspan fill="#9a9a9a">Data/Stream </tspan><tspan fill="#ffffff">--&gt;  Kafka | Redis | XGBoost | SHAP</tspan></text>
-    <text x="56" y="760"><tspan fill="#9a9a9a">Databases   </tspan><tspan fill="#ffffff">--&gt;  MySQL | PostgreSQL | SQLite</tspan></text>
-    <text x="56" y="790"><tspan fill="#9a9a9a"> Security    </tspan><tspan fill="#ffffff">--&gt;  JWT | RBAC | BCrypt | CSRF | Audit Logging</tspan></text>
-    <text x="56" y="820"><tspan fill="#9a9a9a">  Tools       </tspan><tspan fill="#ffffff">--&gt;  Git | GitHub | Docker | Maven | IntelliJ</tspan></text>
-    <text x="56" y="880" fill="#555555">----------------------------------------------------------------------------</text>
-    <text x="56" y="950"><tspan fill="#ffffff" class="bold">shoheb@github:~$ </tspan><tspan fill="#ffffff" class="bold">./projects.sh</tspan></text>
-    <text x="56" y="1010"><tspan fill="#ffffff">What I've Built</tspan></text>
+    <text x="56" y="255" fill="#ffffff">A backend-minded CS student with builder instincts and debugging patience.</text>
+    <text x="56" y="300" fill="#9a9a9a">&gt; Usually found around Java, Spring Boot, SQL, APIs, auth, and service design.</text>
+    <text x="56" y="330" fill="#9a9a9a">&gt; Strong bias toward clean abstractions, useful logs, and code future-me can trust.</text>
+    <text x="56" y="360" fill="#9a9a9a"> &gt; Learning style: build the thing, break the thing, understand the thing, simplify the thing.</text>
+    <text x="56" y="390" fill="#9a9a9a"> &gt; Current arc: turning curiosity into reliable, production-minded engineering.</text>
+    <text x="56" y="455" fill="#555555">----------------------------------------------------------------------------</text>
+    <text x="56" y="525"><tspan fill="#ffffff" class="bold">shoheb@github:~$ </tspan><tspan fill="#ffffff" class="bold">./skills.sh</tspan></text>
+    <text x="56" y="585"><tspan fill="#9a9a9a">  Languages   </tspan><tspan fill="#ffffff">--&gt;  Java | C++ | C | Python | SQL</tspan></text>
+    <text x="56" y="615"><tspan fill="#9a9a9a">Backend     </tspan><tspan fill="#ffffff">--&gt;  Spring Boot | Spring Security | Hibernate | FastAPI</tspan></text>
+    <text x="56" y="645"><tspan fill="#9a9a9a">Data/Stream </tspan><tspan fill="#ffffff">--&gt;  Kafka | Redis | XGBoost | SHAP</tspan></text>
+    <text x="56" y="675"><tspan fill="#9a9a9a">Databases   </tspan><tspan fill="#ffffff">--&gt;  MySQL | PostgreSQL | SQLite</tspan></text>
+    <text x="56" y="705"><tspan fill="#9a9a9a"> Security    </tspan><tspan fill="#ffffff">--&gt;  JWT | RBAC | BCrypt | CSRF | Audit Logging</tspan></text>
+    <text x="56" y="735"><tspan fill="#9a9a9a">  Tools       </tspan><tspan fill="#ffffff">--&gt;  Git | GitHub | Docker | Maven | IntelliJ</tspan></text>
+    <text x="56" y="795" fill="#555555">----------------------------------------------------------------------------</text>
+    <text x="56" y="865"><tspan fill="#ffffff" class="bold">shoheb@github:~$ </tspan><tspan fill="#ffffff" class="bold">./projects.sh</tspan></text>
+    <text x="56" y="925"><tspan fill="#ffffff">What I've Built</tspan></text>
 
-    <text x="56" y="1055"><tspan fill="#9a9a9a"> </tspan><tspan fill="#ffffff" class="bold">IntelliGuard</tspan><tspan fill="#9a9a9a"> --&gt; Real-time fraud detection engine, XGBoost + Kafka +</tspan></text>
-    <text x="56" y="1080" fill="#9a9a9a">       Redis, sub-100ms scoring with SHAP explainability.</text>
+    <text x="56" y="970"><tspan fill="#9a9a9a"> </tspan><tspan fill="#ffffff" class="bold">IntelliGuard</tspan><tspan fill="#9a9a9a"> --&gt; Real-time fraud detection engine, XGBoost + Kafka +</tspan></text>
+    <text x="56" y="995" fill="#9a9a9a">       Redis, sub-100ms scoring with SHAP explainability.</text>
 
-    <text x="56" y="1120"><tspan fill="#9a9a9a"> </tspan><tspan fill="#ffffff" class="bold">CognOS</tspan><tspan fill="#9a9a9a"> --&gt; Local-first AI desktop assistant with privacy-by-design</tspan></text>
-    <text x="56" y="1145" fill="#9a9a9a">       context capture and a FastAPI backend.</text>
+    <text x="56" y="1035"><tspan fill="#9a9a9a"> </tspan><tspan fill="#ffffff" class="bold">CognOS</tspan><tspan fill="#9a9a9a"> --&gt; Local-first AI desktop assistant with privacy-by-design</tspan></text>
+    <text x="56" y="1060" fill="#9a9a9a">       context capture and a FastAPI backend.</text>
 
-    <text x="56" y="1185"><tspan fill="#9a9a9a"> </tspan><tspan fill="#ffffff" class="bold">CycleCare</tspan><tspan fill="#9a9a9a"> --&gt; AI-powered menstrual health &amp; wellness platform,</tspan></text>
-    <text x="56" y="1210" fill="#9a9a9a">       Spring Boot + Spring Security + Hibernate.</text>
+    <text x="56" y="1100"><tspan fill="#9a9a9a"> </tspan><tspan fill="#ffffff" class="bold">CycleCare</tspan><tspan fill="#9a9a9a"> --&gt; AI-powered menstrual health &amp; wellness platform,</tspan></text>
+    <text x="56" y="1125" fill="#9a9a9a">       Spring Boot + Spring Security + Hibernate.</text>
 
-    <text x="56" y="1255" fill="#555555">----------------------------------------------------------------------------</text>
-    <text x="56" y="1325"><tspan fill="#ffffff" class="bold">shoheb@github:~$ </tspan><tspan fill="#ffffff" class="bold">./connect.sh</tspan></text>
-    <text x="56" y="1385"><tspan fill="#9a9a9a">LinkedIn  </tspan><tspan fill="#ffffff">--&gt;  linkedin.com/in/shohebtalha</tspan></text>
-    <text x="56" y="1415"><tspan fill="#9a9a9a">Email     </tspan><tspan fill="#ffffff">--&gt;  shohebtalha@gmail.com</tspan></text>
-    <text x="56" y="1460" fill="#555555">----------------------------------------------------------------------------</text>
-    <text x="56" y="1495"><tspan fill="#ffffff" class="bold">shoheb@github:~$ </tspan><tspan fill="#ffffff">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+    <text x="56" y="1170" fill="#555555">----------------------------------------------------------------------------</text>
+    <text x="56" y="1240"><tspan fill="#ffffff" class="bold">shoheb@github:~$ </tspan><tspan fill="#ffffff" class="bold">./connect.sh</tspan></text>
+    <text x="56" y="1300"><tspan fill="#9a9a9a">LinkedIn  </tspan><tspan fill="#ffffff">--&gt;  linkedin.com/in/shohebtalha</tspan></text>
+    <text x="56" y="1330"><tspan fill="#9a9a9a">Email     </tspan><tspan fill="#ffffff">--&gt;  shohebtalha@gmail.com</tspan></text>
+    <text x="56" y="1375" fill="#555555">----------------------------------------------------------------------------</text>
+    <text x="56" y="1410"><tspan fill="#ffffff" class="bold">shoheb@github:~$ </tspan><tspan fill="#ffffff">█<animate attributeName="opacity" values="1;1;0;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
   </g>
 </svg>
